@@ -48,84 +48,6 @@ AWS multi-account platforms, Terraform, Kubernetes, CI/CD, Security Hub and FinO
 </tr>
 </table>
 
-## 🚀 Flagship: Tiled Map Builder MCP
-
-<a href="https://github.com/4math2379/Tiled-MCP-Server"><img src="https://raw.githubusercontent.com/4math2379/Tiled-MCP-Server/main/docs/assets/banner.svg" alt="Tiled Map Builder MCP: an isometric crypt room built from the project's sprites" width="100%"></a>
-
-**An MCP server that lets AI agents build isometric [Tiled](https://www.mapeditor.org) maps**: rooms, corridors, doors, traps, chests and spawns, validated and saved as files that open directly in Tiled.
-
-- 🗺️ **30 MCP tools**, 3 one-call layout presets and 20 themes, 12 of them with bundled isometric sprites.
-- 🛡️ **Built for agents**: an invalid placement fails with a message that says how to fix it, and `validate_map` checks the map before export.
-- 🔌 Works with **any MCP client**: Claude Code, Claude Desktop, Cursor, VS Code, Zed, OpenCode, and agents running NVIDIA Nemotron.
-- 🤗 **Live on Hugging Face**: describe a map in any language and download it, or connect your agent to the hosted MCP endpoint. Paid model calls run on the visitor's own Hugging Face account.
-
-<p>
-  <a href="https://huggingface.co/spaces/4math/tiled-map-builder"><img alt="Open in Hugging Face Spaces" src="https://huggingface.co/datasets/huggingface/badges/resolve/main/open-in-hf-spaces-md.svg"></a>
-  <a href="https://github.com/4math2379/Tiled-MCP-Server"><img alt="Source on GitHub" src="https://img.shields.io/badge/Source-Tiled--MCP--Server-181717?style=for-the-badge&logo=github"></a>
-</p>
-
-```bash
-claude mcp add --transport http tiled-map-builder https://4math-tiled-map-builder.hf.space/mcp \
-  --header "Authorization: Bearer hf_YOUR_TOKEN"
-```
-
-## 🃏 Learning project: Teklo Study
-
-<a href="https://github.com/4math2379/Evo-Study-FAB-ccg"><img src="https://raw.githubusercontent.com/4math2379/Evo-Study-FAB-ccg/master/docs/assets/banner.svg" alt="Teklo Study: four fan-made Quantum Evo cards for Teklovossen above a win-rate chart" width="100%"></a>
-
-**Dream cards for Teklovossen, the Mechanologist hero of Flesh and Blood**, plus a small game simulator and a win-rate model, written as a step-by-step way to learn machine learning in Jupyter.
-
-- 🃏 **38 fan-made cards** along four tech paths (AI, Nano, Quantum, Bio), with concept art.
-- ⚔️ **A readable game simulator**: 800 random decks × 50 games each, against one fixed opponent.
-- 📓 **Learning notebooks**: sanity checks, feature engineering, the leakage trap, cross-validation, learning curves and a held-out test set.
-- 📈 **An honest model**: cross-validated R² 0.67 and 0.68 on unseen decks, where the first version scored −1.33.
-- 🤗 **Next**: an LLM through Hugging Face Inference Providers reads the card texts, and the fixed model goes to the Hub.
-
-<p>
-  <a href="https://github.com/4math2379/Evo-Study-FAB-ccg"><img alt="Source on GitHub" src="https://img.shields.io/badge/Source-Evo--Study--FAB--ccg-181717?style=for-the-badge&logo=github"></a>
-  <a href="https://huggingface.co/4math/FAB_Prediction_Model"><img alt="Model on Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-FAB__Prediction__Model-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"></a>
-</p>
-
-<sub>Fan-made and educational. Not affiliated with Legend Story Studios.</sub>
-
-## 🇪🇺 Research: Sovereign AI <sub>(in French)</sub>
-
-<a href="https://github.com/4math2379/Recherches-IA-Souveraine"><img src="https://raw.githubusercontent.com/4math2379/Recherches-IA-Souveraine/main/docs/assets/banner.svg" alt="Recherches : IA souveraine. Three layers: European cloud (Mistral on Scaleway), on-prem AI factory (NVIDIA InfiniBand), GPU clusters (Slurm)" width="100%"></a>
-
-**How to host generative AI and keep control of your data**: research reports, reference architectures and Terraform templates, written in French.
-
-- 📚 **10 reports** as standalone HTML pages, each with its sources and what is still to verify.
-- 🇪🇺 **European cloud**: Mistral on Scaleway in the Paris region, with inference modes, costs and GPU availability.
-- 🟩 **On-prem AI factory**: NVIDIA GPUs linked by InfiniBand, from Quantum-X800 to a local lab that starts on the ibsim simulator.
-- 🗓️ **GPU clusters** scheduled with Slurm, with a proof of concept run on a simulated fabric.
-- 🧱 **4 Terraform products** deployable from GitHub Actions: a Mistral API gateway, RAG, agents and analytics, on a shared private, secure-by-default foundation.
-
-<p>
-  <a href="https://github.com/4math2379/Recherches-IA-Souveraine"><img alt="Source on GitHub" src="https://img.shields.io/badge/Source-Recherches--IA--Souveraine-181717?style=for-the-badge&logo=github"></a>
-</p>
-
-## 🧪 More open work
-
-| Project | What it is | Built with |
-|---|---|---|
-| **[nvidia-coding-agent-lab](https://github.com/4math2379/nvidia-coding-agent-lab)**<br><sub>[▶ animated architecture](https://4math2379.github.io/nvidia-coding-agent-lab/)</sub> | An NVIDIA-specialised coding agent: Nemotron served with vLLM on serverless GPUs, wired into Zed and OpenCode, with NVIDIA's docs available over MCP. The same container runs on-prem, and a multi-node InfiniBand lab rehearses the cluster. | Nemotron · vLLM · Modal · MCP |
-| **[aws-security-hub-soc](https://github.com/4math2379/aws-security-hub-soc)** | Security assessment across AWS accounts for SOC and audit teams: Security Hub findings plus Prowler audits. | AWS · Prowler · Shell |
-| **[aws-finops-tools](https://github.com/4math2379/aws-finops-tools)** | A Docker-based toolkit for AWS cost management and optimisation. | AWS · Docker |
-
-## 🔭 Now
-
-I'm moving my agent work into the open. The MCP servers and models behind my projects are being published here and on [Hugging Face](https://huggingface.co/4math), one at a time, each with docs, tests and a live demo.
-**⭐ Star or follow to get them first.**
-
-## 🧱 Toolbox
-
-| | |
-|---|---|
-| **AI and agents** | ![Model Context Protocol](https://img.shields.io/badge/MCP-8B5CF6?style=for-the-badge&logo=modelcontextprotocol&logoColor=white) ![NVIDIA](https://img.shields.io/badge/NVIDIA%20Nemotron-76B900?style=for-the-badge&logo=nvidia&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black) ![vLLM](https://img.shields.io/badge/vLLM-30A2FF?style=for-the-badge) ![Mistral AI](https://img.shields.io/badge/Mistral%20AI-FA520F?style=for-the-badge&logo=mistralai&logoColor=white) ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white) ![AWS Bedrock](https://img.shields.io/badge/AWS%20Bedrock-01A88D?style=for-the-badge) |
-| **Languages** | ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![Shell](https://img.shields.io/badge/Shell-121011?style=for-the-badge&logo=gnubash&logoColor=white) |
-| **Cloud and platform** | ![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge) ![Scaleway](https://img.shields.io/badge/Scaleway-4F0599?style=for-the-badge&logo=scaleway&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white) |
-| **Delivery and security** | ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2671E5?style=for-the-badge&logo=githubactions&logoColor=white) ![GitLab CI](https://img.shields.io/badge/GitLab%20CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white) ![AWS Security Hub](https://img.shields.io/badge/Security%20Hub-DD344C?style=for-the-badge) |
-
 ## 📈 Track record
 
 <table>
@@ -137,7 +59,110 @@ I'm moving my agent work into the open. The MCP servers and models behind my pro
 </tr>
 </table>
 
-<sub>Most of my professional work lives in private repositories; what you see here is the open part.</sub>
+<sub>Most of my professional work lives in private repositories; what you see below is the open part.</sub>
+
+## 🚀 Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/4math2379/Tiled-MCP-Server"><img src="https://raw.githubusercontent.com/4math2379/Tiled-MCP-Server/main/docs/assets/banner.svg" alt="Tiled Map Builder MCP: an isometric crypt room built from the project's sprites" width="100%"></a>
+
+### 🗺️ Tiled Map Builder MCP
+**An MCP server that lets AI agents build isometric [Tiled](https://www.mapeditor.org) maps**, validated and saved as files that open directly in Tiled.
+
+- **35 MCP tools**, 20 themes, maps up to 256×256
+- **Buildings you can enter**: each house, tavern or castle gets its own linked interior map
+- **Live on Hugging Face**: describe a map in any language, download the `.zip`
+
+<a href="https://huggingface.co/spaces/4math/tiled-map-builder"><img alt="Open in Hugging Face Spaces" src="https://huggingface.co/datasets/huggingface/badges/resolve/main/open-in-hf-spaces-md.svg"></a>
+<a href="https://github.com/4math2379/Tiled-MCP-Server"><img alt="Source on GitHub" src="https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github"></a>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/4math2379/nvidia-coding-agent-lab"><img src="https://raw.githubusercontent.com/4math2379/nvidia-coding-agent-lab/main/docs/assets/banner.svg" alt="NVIDIA Coding Agent Lab: the lab architecture in miniature, from Zed and OpenCode to vLLM on GPUs, InfiniBand and on-prem" width="100%"></a>
+
+### 🟩 NVIDIA Coding Agent Lab
+**An NVIDIA-specialised coding agent**: Nemotron served with vLLM on serverless GPUs, wired into Zed and OpenCode, with NVIDIA's docs over MCP.
+
+- **~88 tok/s on one RTX PRO 6000**, ~$3/h, scales to zero
+- **Secured and reproducible**: API key on every route, pinned model revisions, smoke-tested
+- **Ready to move on-prem**: same container, plus a multi-node InfiniBand lab
+
+<a href="https://4math2379.github.io/nvidia-coding-agent-lab/"><img alt="Animated architecture" src="https://img.shields.io/badge/▶%20Animated%20architecture-76B900?style=for-the-badge&logo=nvidia&logoColor=white"></a>
+<a href="https://github.com/4math2379/nvidia-coding-agent-lab"><img alt="Source on GitHub" src="https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github"></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/4math2379/Recherches-IA-Souveraine"><img src="https://raw.githubusercontent.com/4math2379/Recherches-IA-Souveraine/main/docs/assets/banner.svg" alt="Recherches : IA souveraine. Three layers: European cloud (Mistral on Scaleway), on-prem AI factory (NVIDIA InfiniBand), GPU clusters (Slurm)" width="100%"></a>
+
+### 🇪🇺 Research: Sovereign AI <sub>(in French)</sub>
+**How to host generative AI and keep control of your data**: research reports, reference architectures and Terraform templates.
+
+- **10 reports**, each with its sources and what is still to verify
+- **European cloud and on-prem AI factory**: Mistral on Scaleway, NVIDIA GPUs over InfiniBand, Slurm
+- **4 Terraform products** deployable from GitHub Actions on a secure-by-default foundation
+
+<a href="https://github.com/4math2379/Recherches-IA-Souveraine"><img alt="Source on GitHub" src="https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github"></a>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/4math2379/Evo-Study-FAB-ccg"><img src="https://raw.githubusercontent.com/4math2379/Evo-Study-FAB-ccg/master/docs/assets/banner.svg" alt="Teklo Study: four fan-made Quantum Evo cards for Teklovossen above a win-rate chart" width="100%"></a>
+
+### 🃏 Learning project: Teklo Study
+**Dream cards for Teklovossen, the Mechanologist hero of Flesh and Blood**, a game simulator and a win-rate model, written to learn machine learning step by step in Jupyter.
+
+- **38 fan-made cards** along four tech paths (AI, Nano, Quantum, Bio)
+- **800 decks × 50 games** simulated against a fixed opponent
+- **An honest model**: cross-validated R² 0.67, where the first version scored −1.33
+
+<a href="https://github.com/4math2379/Evo-Study-FAB-ccg"><img alt="Source on GitHub" src="https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github"></a>
+<a href="https://huggingface.co/4math/FAB_Prediction_Model"><img alt="Model on Hugging Face" src="https://img.shields.io/badge/Model-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"></a>
+
+<sub>Fan-made and educational. Not affiliated with Legend Story Studios.</sub>
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>⚡ Connect your agent to the Tiled Map Builder MCP in one line</b></summary>
+
+```bash
+claude mcp add --transport http tiled-map-builder https://4math-tiled-map-builder.hf.space/mcp \
+  --header "Authorization: Bearer hf_YOUR_TOKEN"
+```
+
+Map editing is free; paid model calls run on your own Hugging Face account.
+
+</details>
+
+## 🧪 More open work
+
+| Project | What it is | Built with |
+|---|---|---|
+| **[aws-security-hub-soc](https://github.com/4math2379/aws-security-hub-soc)** | Security assessment across AWS accounts for SOC and audit teams: Security Hub findings plus Prowler audits. | AWS · Prowler · Shell |
+| **[aws-finops-tools](https://github.com/4math2379/aws-finops-tools)** | A Docker-based toolkit for AWS cost management and optimisation. | AWS · Docker |
+
+## 🧱 Toolbox
+
+| | |
+|---|---|
+| **AI and agents** | ![Model Context Protocol](https://img.shields.io/badge/MCP-8B5CF6?style=for-the-badge&logo=modelcontextprotocol&logoColor=white) ![NVIDIA](https://img.shields.io/badge/NVIDIA%20Nemotron-76B900?style=for-the-badge&logo=nvidia&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black) ![vLLM](https://img.shields.io/badge/vLLM-30A2FF?style=for-the-badge) ![Mistral AI](https://img.shields.io/badge/Mistral%20AI-FA520F?style=for-the-badge&logo=mistralai&logoColor=white) ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white) ![AWS Bedrock](https://img.shields.io/badge/AWS%20Bedrock-01A88D?style=for-the-badge) |
+| **Languages** | ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![Shell](https://img.shields.io/badge/Shell-121011?style=for-the-badge&logo=gnubash&logoColor=white) |
+| **Cloud and platform** | ![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge) ![Scaleway](https://img.shields.io/badge/Scaleway-4F0599?style=for-the-badge&logo=scaleway&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white) |
+| **Delivery and security** | ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2671E5?style=for-the-badge&logo=githubactions&logoColor=white) ![GitLab CI](https://img.shields.io/badge/GitLab%20CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white) ![AWS Security Hub](https://img.shields.io/badge/Security%20Hub-DD344C?style=for-the-badge) |
+
+## 🔭 Now
+
+I'm moving my agent work into the open. The MCP servers and models behind my projects are being published here and on [Hugging Face](https://huggingface.co/4math), one at a time, each with docs, tests and a live demo.
+**⭐ Star or follow to get them first.**
 
 ## 🤝 Let's work together
 

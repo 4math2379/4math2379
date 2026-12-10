@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://4math2379.github.io/"><img alt="Website" src="https://img.shields.io/badge/Website-Docs%20%26%20diagrams-44C4A4?style=for-the-badge&logo=githubpages&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/jonathansinien/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Let's%20talk-0A66C2?style=for-the-badge"></a>
   <a href="https://huggingface.co/4math"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-4math-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"></a>
   <a href="https://x.com/Vesuviian"><img alt="X" src="https://img.shields.io/badge/X-@Vesuviian-000000?style=for-the-badge&logo=x&logoColor=white"></a>
@@ -12,6 +13,8 @@
 <h3 align="center">I design AI systems that agents can rely on:<br>MCP servers, open models on GPUs you control, and the cloud underneath.</h3>
 
 <p align="center"><sub>Paris, France · AI architecture · Model Context Protocol · NVIDIA · Hugging Face · AWS · DevSecOps</sub></p>
+
+<p align="center"><b>Start here: <a href="https://4math2379.github.io/">4math2379.github.io</a></b>, the docs, diagrams and research of my three main projects, explained in plain words.</p>
 
 ---
 

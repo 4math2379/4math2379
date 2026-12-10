@@ -82,12 +82,12 @@ AWS multi-account platforms, Terraform, Kubernetes, CI/CD, Security Hub and FinO
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/4math2379/nvidia-coding-agent-lab"><img src="https://raw.githubusercontent.com/4math2379/nvidia-coding-agent-lab/main/docs/assets/banner.svg" alt="NVIDIA Coding Agent Lab: the lab architecture in miniature, from Zed and OpenCode to vLLM on GPUs, InfiniBand and on-prem" width="100%"></a>
+<a href="https://github.com/4math2379/nvidia-coding-agent-lab"><img src="https://raw.githubusercontent.com/4math2379/nvidia-coding-agent-lab/main/docs/assets/banner.svg" alt="NVIDIA Coding Agent Lab: the lab architecture in miniature, from Hermes Agent and OpenCode to vLLM on GPUs, InfiniBand and on-prem" width="100%"></a>
 
 ### 🟩 NVIDIA Coding Agent Lab
-**An NVIDIA-specialised coding agent**: Nemotron served with vLLM on serverless GPUs, wired into Zed and OpenCode, with NVIDIA's docs over MCP.
+**An NVIDIA-specialised coding agent**: Nemotron and Mistral Devstral served with vLLM on serverless GPUs, wired into Hermes Agent and OpenCode, with NVIDIA's docs over MCP.
 
-- **~88 tok/s on one RTX PRO 6000**, ~$3/h, scales to zero
+- **16 agent sessions at once on one RTX PRO 6000** (1.7 s to first token), ~$3/h, scales to zero
 - **Secured and reproducible**: API key on every route, pinned model revisions, smoke-tested
 - **Ready to move on-prem**: same container, plus a multi-node InfiniBand lab
 
